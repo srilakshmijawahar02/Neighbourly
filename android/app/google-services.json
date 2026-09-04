@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873943494202",
+    "project_id": "neighbourly-496c1",
+    "storage_bucket": "neighbourly-496c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873943494202:android:905a9b6d3256654fdbcf03",
+        "android_client_info": {
+          "package_name": "com.example.neighbourlyog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCMLG7eFaObzALRqf-YKwL4LcEtA_Y9Es"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
